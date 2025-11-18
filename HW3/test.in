@@ -1,0 +1,23 @@
+# create stacks
+Create_stack 3 0
+
+# add students
+ Add_student 11 dan 22 0
+# Add_student 12 samir 24 0
+# Add_student 2023 yara 22 0
+# Add_student 2024 yara 22 0
+
+# print stack content
+# Print_stack 0
+
+# Remove_student 0
+# Print_stack 0
+# Remove_student 0
+# Print_stack 0
+
+
+# Add_student 2023 yara 22 0
+# Add_student 12 samir 24 0
+Print_stack 0
+
+Peek_stack 0

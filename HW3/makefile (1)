@@ -1,0 +1,19 @@
+CC=gcc #compiler
+CLINK=$(CC) #linker
+CFLAGS=-g -Wall -std=c99 #flags
+OBJS=main.o stack.o student.o #objected files
+
+prog.exe: $(OBJS)
+	$(CCLINK) $(OBJS) -o prog.exe
+
+student.o: student.c student.h
+	$(CC) $(CFLAGS) -c student.c
+
+stack.o: stack.c stack.h 
+	$(CC) $(CFLAGS) -c stack.c
+
+main.o: main.c student.h stack.h
+	$(CC) $(CFLAGS) -c main.c
+
+clean:
+	rm -rf *.o *.exe

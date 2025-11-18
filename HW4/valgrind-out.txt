@@ -1,0 +1,325 @@
+==804== Memcheck, a memory error detector
+==804== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==804== Using Valgrind-3.15.0-608cb11914-20190413 and LibVEX; rerun with -h for copyright info
+==804== Command: ./prog.exe
+==804== Parent PID: 511
+==804== 
+--804-- 
+--804-- Valgrind options:
+--804--    --leak-check=full
+--804--    --show-leak-kinds=all
+--804--    --track-origins=yes
+--804--    --verbose
+--804--    --log-file=valgrind-out.txt
+--804-- Contents of /proc/version:
+--804--   Linux version 5.15.153.1-microsoft-standard-WSL2 (root@941d701f84f1) (gcc (GCC) 11.2.0, GNU ld (GNU Binutils) 2.37) #1 SMP Fri Mar 29 23:14:13 UTC 2024
+--804-- 
+--804-- Arch and hwcaps: AMD64, LittleEndian, amd64-cx16-lzcnt-rdtscp-sse3-ssse3-avx-avx2-bmi-f16c-rdrand
+--804-- Page sizes: currently 4096, max supported 4096
+--804-- Valgrind library directory: /usr/lib/x86_64-linux-gnu/valgrind
+--804-- Reading syms from /mnt/c/Users/Nicole/OneDrive - Technion/Documents/לימודים/סמסטר 6/ממת/HW4/prog.exe
+--804-- Reading syms from /usr/lib/x86_64-linux-gnu/ld-2.31.so
+--804--   Considering /usr/lib/debug/.build-id/db/0420f708b806cf03260aadb916c330049580b7.debug ..
+--804--   .. build-id is valid
+--804-- Reading syms from /usr/lib/x86_64-linux-gnu/valgrind/memcheck-amd64-linux
+--804--    object doesn't have a symbol table
+--804--    object doesn't have a dynamic symbol table
+--804-- Scheduler: using generic scheduler lock implementation.
+--804-- Reading suppressions file: /usr/lib/x86_64-linux-gnu/valgrind/default.supp
+==804== embedded gdbserver: reading from /tmp/vgdb-pipe-from-vgdb-to-804-by-nicole-on-???
+==804== embedded gdbserver: writing to   /tmp/vgdb-pipe-to-vgdb-from-804-by-nicole-on-???
+==804== embedded gdbserver: shared mem   /tmp/vgdb-pipe-shared-mem-vgdb-804-by-nicole-on-???
+==804== 
+==804== TO CONTROL THIS PROCESS USING vgdb (which you probably
+==804== don't want to do, unless you know exactly what you're doing,
+==804== or are doing some strange experiment):
+==804==   /usr/lib/x86_64-linux-gnu/valgrind/../../bin/vgdb --pid=804 ...command...
+==804== 
+==804== TO DEBUG THIS PROCESS USING GDB: start GDB like this
+==804==   /path/to/gdb ./prog.exe
+==804== and then give GDB the following command
+==804==   target remote | /usr/lib/x86_64-linux-gnu/valgrind/../../bin/vgdb --pid=804
+==804== --pid is optional if only one valgrind process is running
+==804== 
+--804-- REDIR: 0x4022e20 (ld-linux-x86-64.so.2:strlen) redirected to 0x580c9ce2 (???)
+--804-- REDIR: 0x4022bf0 (ld-linux-x86-64.so.2:index) redirected to 0x580c9cfc (???)
+--804-- Reading syms from /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_core-amd64-linux.so
+--804--    object doesn't have a symbol table
+--804-- Reading syms from /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so
+--804--    object doesn't have a symbol table
+==804== WARNING: new redirection conflicts with existing -- ignoring it
+--804--     old: 0x04022e20 (strlen              ) R-> (0000.0) 0x580c9ce2 ???
+--804--     new: 0x04022e20 (strlen              ) R-> (2007.0) 0x0483f060 strlen
+--804-- REDIR: 0x401f600 (ld-linux-x86-64.so.2:strcmp) redirected to 0x483ffd0 (strcmp)
+--804-- REDIR: 0x4023380 (ld-linux-x86-64.so.2:mempcpy) redirected to 0x4843a20 (mempcpy)
+--804-- Reading syms from /mnt/c/Users/Nicole/OneDrive - Technion/Documents/לימודים/סמסטר 6/ממת/HW4/libgrades.so
+--804-- Reading syms from /usr/lib/x86_64-linux-gnu/libc-2.31.so
+--804--   Considering /usr/lib/debug/.build-id/07/02430aef5fa3dda43986563e9ffcc47efbd75e.debug ..
+--804--   .. build-id is valid
+--804-- Reading syms from /mnt/c/Users/Nicole/OneDrive - Technion/Documents/לימודים/סמסטר 6/ממת/HW4/liblinked-list.so
+--804-- REDIR: 0x48f8480 (libc.so.6:memmove) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7780 (libc.so.6:strncpy) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f87b0 (libc.so.6:strcasecmp) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f70a0 (libc.so.6:strcat) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f77e0 (libc.so.6:rindex) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f9c50 (libc.so.6:rawmemchr) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x4914ce0 (libc.so.6:wmemchr) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x4914820 (libc.so.6:wcscmp) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f85e0 (libc.so.6:mempcpy) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f8410 (libc.so.6:bcmp) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7710 (libc.so.6:strncmp) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7150 (libc.so.6:strcmp) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f8540 (libc.so.6:memset) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x49147e0 (libc.so.6:wcschr) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7670 (libc.so.6:strnlen) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7230 (libc.so.6:strcspn) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f8800 (libc.so.6:strncasecmp) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f71d0 (libc.so.6:strcpy) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f8950 (libc.so.6:memcpy@@GLIBC_2.14) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x4915f50 (libc.so.6:wcsnlen) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x4914860 (libc.so.6:wcscpy) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7820 (libc.so.6:strpbrk) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7100 (libc.so.6:index) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7630 (libc.so.6:strlen) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x4900bb0 (libc.so.6:memrchr) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f8850 (libc.so.6:strcasecmp_l) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f83d0 (libc.so.6:memchr) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x4914930 (libc.so.6:wcslen) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f7ae0 (libc.so.6:strspn) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f8750 (libc.so.6:stpncpy) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f86f0 (libc.so.6:stpcpy) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f9c90 (libc.so.6:strchrnul) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x48f88a0 (libc.so.6:strncasecmp_l) redirected to 0x48311d0 (_vgnU_ifunc_wrapper)
+--804-- REDIR: 0x49e0730 (libc.so.6:__strrchr_avx2) redirected to 0x483ea10 (rindex)
+--804-- REDIR: 0x48f20e0 (libc.so.6:malloc) redirected to 0x483b780 (malloc)
+--804-- REDIR: 0x49e3d90 (libc.so.6:__memset_avx2_unaligned_erms) redirected to 0x48428e0 (memset)
+--804-- REDIR: 0x49dbcc0 (libc.so.6:__strspn_sse42) redirected to 0x4843ef0 (strspn)
+--804-- REDIR: 0x49dba40 (libc.so.6:__strcspn_sse42) redirected to 0x4843e10 (strcspn)
+--804-- REDIR: 0x49dbdf0 (libc.so.6:__strcmp_avx2) redirected to 0x483fed0 (strcmp)
+--804-- REDIR: 0x49e0900 (libc.so.6:__strlen_avx2) redirected to 0x483ef40 (strlen)
+--804-- REDIR: 0x49e38f0 (libc.so.6:__mempcpy_avx_unaligned_erms) redirected to 0x4843660 (mempcpy)
+--804-- REDIR: 0x48f26d0 (libc.so.6:free) redirected to 0x483c9d0 (free)
+--804-- REDIR: 0x49e1e40 (libc.so.6:__strcpy_avx2) redirected to 0x483f090 (strcpy)
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B412: destroy_student (grades.c:66)
+==804==    by 0x484B826: grades_add_student (grades.c:200)
+==804==    by 0x109879: command_add_student (main.c:178)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804==  Address 0x1ffefff8ec is on thread 1's stack
+==804==  in frame #6, created by parse_input (main.c:81)
+==804== 
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B477: destroy_student (grades.c:79)
+==804==    by 0x484B826: grades_add_student (grades.c:200)
+==804==    by 0x109879: command_add_student (main.c:178)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804==  Address 0x1ffefff6c0 is on thread 1's stack
+==804==  in frame #2, created by grades_add_student (grades.c:163)
+==804== 
+--804-- REDIR: 0x49e0540 (libc.so.6:__strchrnul_avx2) redirected to 0x4843540 (strchrnul)
+--804-- REDIR: 0x49e3910 (libc.so.6:__memcpy_avx_unaligned_erms) redirected to 0x48429f0 (memmove)
+==804== Invalid read of size 8
+==804==    at 0x484B2FC: destroy_course (grades.c:30)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B46B: destroy_student (grades.c:78)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Address 0x4a54e70 is 0 bytes inside a block of size 16 free'd
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B312: destroy_course (grades.c:31)
+==804==    by 0x484B454: destroy_student (grades.c:75)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Block was alloc'd at
+==804==    at 0x483B7F3: malloc (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B355: clone_course (grades.c:41)
+==804==    by 0x4A4B2B9: list_push_back (linked-list.c:78)
+==804==    by 0x484B99C: grades_add_grade (grades.c:243)
+==804==    by 0x1098F3: command_add_grade (main.c:187)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804== 
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B306: destroy_course (grades.c:30)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B46B: destroy_student (grades.c:78)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Address 0x4a54ec0 is 0 bytes inside a block of size 31 free'd
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B306: destroy_course (grades.c:30)
+==804==    by 0x484B454: destroy_student (grades.c:75)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Block was alloc'd at
+==804==    at 0x483B7F3: malloc (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B382: clone_course (grades.c:44)
+==804==    by 0x4A4B2B9: list_push_back (linked-list.c:78)
+==804==    by 0x484B99C: grades_add_grade (grades.c:243)
+==804==    by 0x1098F3: command_add_grade (main.c:187)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804== 
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B312: destroy_course (grades.c:31)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B46B: destroy_student (grades.c:78)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Address 0x4a54e70 is 0 bytes inside a block of size 16 free'd
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B312: destroy_course (grades.c:31)
+==804==    by 0x484B454: destroy_student (grades.c:75)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Block was alloc'd at
+==804==    at 0x483B7F3: malloc (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B355: clone_course (grades.c:41)
+==804==    by 0x4A4B2B9: list_push_back (linked-list.c:78)
+==804==    by 0x484B99C: grades_add_grade (grades.c:243)
+==804==    by 0x1098F3: command_add_grade (main.c:187)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804== 
+==804== 
+==804== HEAP SUMMARY:
+==804==     in use at exit: 0 bytes in 0 blocks
+==804==   total heap usage: 341 allocs, 459 frees, 12,055 bytes allocated
+==804== 
+==804== All heap blocks were freed -- no leaks are possible
+==804== 
+==804== ERROR SUMMARY: 166 errors from 5 contexts (suppressed: 0 from 0)
+==804== 
+==804== 11 errors in context 1 of 5:
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B477: destroy_student (grades.c:79)
+==804==    by 0x484B826: grades_add_student (grades.c:200)
+==804==    by 0x109879: command_add_student (main.c:178)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804==  Address 0x1ffefff6c0 is on thread 1's stack
+==804==  in frame #2, created by grades_add_student (grades.c:163)
+==804== 
+==804== 
+==804== 11 errors in context 2 of 5:
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B412: destroy_student (grades.c:66)
+==804==    by 0x484B826: grades_add_student (grades.c:200)
+==804==    by 0x109879: command_add_student (main.c:178)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804==  Address 0x1ffefff8ec is on thread 1's stack
+==804==  in frame #6, created by parse_input (main.c:81)
+==804== 
+==804== 
+==804== 48 errors in context 3 of 5:
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B312: destroy_course (grades.c:31)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B46B: destroy_student (grades.c:78)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Address 0x4a54e70 is 0 bytes inside a block of size 16 free'd
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B312: destroy_course (grades.c:31)
+==804==    by 0x484B454: destroy_student (grades.c:75)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Block was alloc'd at
+==804==    at 0x483B7F3: malloc (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B355: clone_course (grades.c:41)
+==804==    by 0x4A4B2B9: list_push_back (linked-list.c:78)
+==804==    by 0x484B99C: grades_add_grade (grades.c:243)
+==804==    by 0x1098F3: command_add_grade (main.c:187)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804== 
+==804== 
+==804== 48 errors in context 4 of 5:
+==804== Invalid free() / delete / delete[] / realloc()
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B306: destroy_course (grades.c:30)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B46B: destroy_student (grades.c:78)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Address 0x4a54ec0 is 0 bytes inside a block of size 31 free'd
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B306: destroy_course (grades.c:30)
+==804==    by 0x484B454: destroy_student (grades.c:75)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Block was alloc'd at
+==804==    at 0x483B7F3: malloc (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B382: clone_course (grades.c:44)
+==804==    by 0x4A4B2B9: list_push_back (linked-list.c:78)
+==804==    by 0x484B99C: grades_add_grade (grades.c:243)
+==804==    by 0x1098F3: command_add_grade (main.c:187)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804== 
+==804== 
+==804== 48 errors in context 5 of 5:
+==804== Invalid read of size 8
+==804==    at 0x484B2FC: destroy_course (grades.c:30)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B46B: destroy_student (grades.c:78)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Address 0x4a54e70 is 0 bytes inside a block of size 16 free'd
+==804==    at 0x483CA3F: free (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B312: destroy_course (grades.c:31)
+==804==    by 0x484B454: destroy_student (grades.c:75)
+==804==    by 0x4A4B20B: list_destroy (linked-list.c:52)
+==804==    by 0x484B731: grades_destroy (grades.c:157)
+==804==    by 0x109445: main (main.c:74)
+==804==  Block was alloc'd at
+==804==    at 0x483B7F3: malloc (in /usr/lib/x86_64-linux-gnu/valgrind/vgpreload_memcheck-amd64-linux.so)
+==804==    by 0x484B355: clone_course (grades.c:41)
+==804==    by 0x4A4B2B9: list_push_back (linked-list.c:78)
+==804==    by 0x484B99C: grades_add_grade (grades.c:243)
+==804==    by 0x1098F3: command_add_grade (main.c:187)
+==804==    by 0x1097EB: run_command (main.c:165)
+==804==    by 0x109704: parse_command (main.c:148)
+==804==    by 0x1095E2: parse_input (main.c:119)
+==804==    by 0x109436: main (main.c:73)
+==804== 
+==804== ERROR SUMMARY: 166 errors from 5 contexts (suppressed: 0 from 0)
